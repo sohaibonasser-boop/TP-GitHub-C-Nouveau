@@ -12,7 +12,7 @@ int main() {
     x = 15;
     y = 3;
 
-    printf("\nNouveau test:\n");
+    printf("\nTest depuis main:\n");
     printf("Addition: %d\n", addition(x, y));
     printf("Soustraction: %d\n", soustraction(x, y));
     printf("Multiplication: %d\n", multiplication(x, y));
