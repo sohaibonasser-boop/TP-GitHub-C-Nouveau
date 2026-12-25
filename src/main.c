@@ -17,6 +17,7 @@ int main() {
     printf("Soustraction: %d\n", soustraction(x, y));
     printf("Multiplication: %d\n", multiplication(x, y));
     printf("Division: %.2f\n", division(x, y));
-
+    printf("Puissance: %d\n", puissance(2, 3));
+    
     return 0;
 }
