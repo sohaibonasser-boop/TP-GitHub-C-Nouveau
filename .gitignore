@@ -1,0 +1,7 @@
+*.o
+*.exe
+calculatrice
+build/
+dist/
+.env
+.vscode/
